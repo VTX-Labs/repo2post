@@ -60,7 +60,7 @@
     "typedoc": "^0.28.0",
     "typedoc-material-theme": "^1.4.0",
     "typescript": "^5.7.2",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@10.6.5",
   "pnpm": {
