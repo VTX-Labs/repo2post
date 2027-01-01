@@ -65,7 +65,7 @@
   "packageManager": "pnpm@10.6.5",
   "pnpm": {
     "overrides": {
-      "typedoc>minimatch": "^11.0.8"
+      "typedoc>minimatch": "^11.0.25"
     }
   }
 }
